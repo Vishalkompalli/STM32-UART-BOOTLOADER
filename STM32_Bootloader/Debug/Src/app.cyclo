@@ -1,0 +1,3 @@
+../Src/app.c:22:20:set_msp	1
+../Src/app.c:33:5:application_is_valid	5
+../Src/app.c:67:6:jump_to_application	1

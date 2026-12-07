@@ -1,0 +1,7 @@
+../Src/main.c:97:17:receive_u32	16	static
+../Src/main.c:114:17:receive_u16	16	static
+../Src/main.c:129:12:program_firmware_data	24	static
+../Src/main.c:181:13:handle_start	8	static
+../Src/main.c:219:13:handle_data	280	static
+../Src/main.c:283:13:handle_end	16	static
+../Src/main.c:332:5:main	16	static

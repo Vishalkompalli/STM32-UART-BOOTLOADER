@@ -1,0 +1,6 @@
+../Src/uart.c:23:6:uart_init	1
+../Src/uart.c:41:6:uart_send_char	2
+../Src/uart.c:47:6:uart_send_string	2
+../Src/uart.c:54:6:uart_receive_char	2
+../Src/uart.c:63:5:uart_receive_char_timeout	3
+../Src/uart.c:76:6:uart_send_byte	2

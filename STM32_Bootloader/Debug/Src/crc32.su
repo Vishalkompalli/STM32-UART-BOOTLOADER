@@ -1,0 +1,3 @@
+../Src/crc32.c:4:10:crc32_init	4	static
+../Src/crc32.c:9:10:crc32_update	32	static
+../Src/crc32.c:36:10:crc32_finalize	16	static
